@@ -1,4 +1,8 @@
-# Smart Workspace File Explorer
+# smart-workspace-file-explorer
+
+Smart Workspace File Explorer is a modern, fully interactive file management application built with React, TypeScript, and Chakra UI. It provides a seamless user experience similar to desktop file systems, with advanced capabilities such as drag-and-drop file organization, multiple view modes (list, grid, and graph), real-time search, sorting, and inline previews for images, videos, and PDFs.
+
+The application uses a JSON-based folder structure as the source of truth, backed by a mock API with caching and optimistic updates. It also includes dark/light theming, responsive design, keyboard accessibility, and export functionality, making it a scalable and extensible solution for file management interfaces.
 
 A React + TypeScript + Chakra UI file explorer built to satisfy the assignment requirements.
 
